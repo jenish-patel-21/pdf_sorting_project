@@ -1,0 +1,15 @@
+myenv/
+__pycache__/
+build/
+dist/
+*.pyc
+sorted_pdfs/
+main.py
+main2.py
+new_file.pdf  
+sorted_new_file.pdf
+XXL_orders1.pdf
+XXL_orders2.pdf
+for_testing.py
+file.pdf
+file1.pdf
